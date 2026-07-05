@@ -59,8 +59,8 @@ Two rules the template enforces everywhere:
 ```
   0  The Lock              ** built ** — you lose to Eve; she hands you the blob
   1  The Unbreakable Idea  ** built ** — XOR/OTP goal; your first attack; XOR is addition
-  2  The One-Time Pad      perfect secrecy — Eve's first silence — but the key is too long
-  3  The Two-Time Pad      reuse the pad → Eve crib-drags English out of both messages
+  2  The One-Time Pad      ** built ** — prove perfect secrecy; Eve's first (hollow) silence
+  3  The Two-Time Pad      ** built ** — reuse the pad → you crib-drag English out of both
   4  The Linear Trap       XOR-only keystreams are linear → Eve solves them in one shot
   5  Confusion & Diffusion an S-box + a bit-permutation; avalanche appears (a trap)
   6  MyCipher              you assemble an SP-network and NAME it; Eve's toolbox bounces
@@ -73,14 +73,16 @@ Two rules the template enforces everywhere:
 
 ## Status
 
-**Five modules are built to full self-study form: 0, 1, 8, 9, 10.** That's a
-walkable *front door* (0 → 1: you lose to Eve, then meet XOR-as-the-one-time-pad
-and build your first attack) and the entire *climax* (8 → 9 → 10: forge the
-finite field, assemble AES, watch your whole arsenal go silent and the blob
-speak). Module 8 (`08-finite-field/`) is the reference template; Module 9 proves
-it scales to a big guided build (the `gf_mul` you write in 8 is imported into 9);
-Module 10 closes the Module 0↔10 loop. The remaining modules (2, 4, 5, 6, 7, 11)
-are designed (`../design/`) and are being built against this template. The
-proof-of-concept theaters and the validated AES summit also live in the
-top-level `../xor2aes/` package. See `../design/CRITIQUE.md` for an honest
-accounting of what is built versus designed.
+**Seven modules are built to full self-study form: 0, 1, 2, 3, 8, 9, 10.** That's
+the whole opening act (0 → 3: you lose to Eve, meet XOR-as-the-one-time-pad,
+build your first two attacks, prove perfect secrecy, then crib-drag a reused pad
+open) and the entire climax (8 → 9 → 10: forge the finite field, assemble AES,
+watch your whole arsenal go silent and the blob speak). Only the mid-game — the
+walls that force confusion and diffusion — is still to build. Module 8
+(`08-finite-field/`) is the reference template; Module 9 proves it scales to a
+big guided build (the `gf_mul` you write in 8 is imported into 9); Module 10
+closes the Module 0↔10 loop. The remaining modules (4, 5, 6, 7, 11) are designed
+(`../design/`) and are being built against this template. The proof-of-concept
+theaters and the validated AES summit also live in the top-level `../xor2aes/`
+package. See `../design/CRITIQUE.md` for an honest accounting of what is built
+versus designed.
