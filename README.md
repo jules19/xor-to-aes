@@ -77,21 +77,22 @@ DESIGN.md, xor2aes-requirements.md     <- the two seed documents this is built o
 
 ## Two things live here
 
-- **[`course/`](course/README.md)** — the actual self-study course. **Modules 8,
-  9, and 10 are built to full learner-facing form** — a continuous playable
-  climb through the climax: clone one, run `theater.py`, fill the TODOs, and
-  `pytest` grades your own code. Eve attacks your cipher in Module 8; the NIST
-  vectors grade your AES in Module 9; your whole arsenal goes silent against it
-  in Module 10. Module 8 is the gold-standard template the rest are built
-  against. Start at [`course/README.md`](course/README.md).
+- **[`course/`](course/README.md)** — the actual self-study course. **Five
+  modules are built to full learner-facing form: 0, 1, 8, 9, 10** — a walkable
+  front door *and* the whole climax. Clone one, run `theater.py`, fill the TODOs,
+  and `pytest` grades your own code: you lose to Eve and build your first attack
+  (0 → 1), forge the finite field (8), assemble AES against the NIST vectors (9),
+  and watch your whole arsenal go silent as the Module 0 blob speaks (10). Module
+  8 is the gold-standard template the rest are built against. Start at
+  [`course/README.md`](course/README.md).
 - **[`xor2aes/`](xor2aes/)** — the proof-of-concept slice: the validated AES
   summit, the Eve engine, and author-facing theaters for Modules 0/3/8/10 that
   prove the arc runs end to end.
 
 ## Status, honestly
 
-Built to full self-study form: **Modules 8, 9, and 10** (the climax stretch).
-Validated as a proof-of-concept: the AES summit, the Eve engine, the author-facing
-theaters, the Module 0↔10 loop. Designed but not yet built to learner form:
-Modules 0, 1, 2, 4, 5, 6, 7 (incl. differential key-recovery), 11. The [`CRITIQUE.md`](design/CRITIQUE.md) is blunt about every gap — read it
+Built to full self-study form: **Modules 0, 1, 8, 9, and 10** — the front door
+and the climax. Validated as a proof-of-concept: the AES summit, the Eve engine,
+the author-facing theaters, the Module 0↔10 loop. Designed but not yet built to
+learner form: Modules 2, 4, 5, 6, 7 (incl. differential key-recovery), 11. The [`CRITIQUE.md`](design/CRITIQUE.md) is blunt about every gap — read it
 before you believe the [`DESIGN.md`](design/DESIGN.md).

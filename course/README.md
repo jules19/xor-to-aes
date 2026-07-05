@@ -57,8 +57,8 @@ Two rules the template enforces everywhere:
 ## Map
 
 ```
-  0  The Lock              you lose to Eve; she hands you a blob you can't read
-  1  The Unbreakable Idea  XOR as the one-time-pad goal; the reveal: XOR is addition
+  0  The Lock              ** built ** — you lose to Eve; she hands you the blob
+  1  The Unbreakable Idea  ** built ** — XOR/OTP goal; your first attack; XOR is addition
   2  The One-Time Pad      perfect secrecy — Eve's first silence — but the key is too long
   3  The Two-Time Pad      reuse the pad → Eve crib-drags English out of both messages
   4  The Linear Trap       XOR-only keystreams are linear → Eve solves them in one shot
@@ -73,13 +73,14 @@ Two rules the template enforces everywhere:
 
 ## Status
 
-**Modules 8, 9, and 10 are built to full self-study form** — the crown wall,
-the summit, and the boss fight: a continuous playable stretch through the climax
-of the course. Module 8 (`08-finite-field/`) is the reference template; Module 9
-(`09-building-aes/`) proves it scales to the big guided build (the `gf_mul` you
-write in 8 is imported straight into 9); Module 10 (`10-eves-silence/`) throws
-the whole earned arsenal at the AES from 9 and closes the Module 0↔10 loop. The
-other modules are designed (`../design/`) and are being built against this
-template. The proof-of-concept theaters and the validated AES summit also live
-in the top-level `../xor2aes/` package. See `../design/CRITIQUE.md` for an honest
+**Five modules are built to full self-study form: 0, 1, 8, 9, 10.** That's a
+walkable *front door* (0 → 1: you lose to Eve, then meet XOR-as-the-one-time-pad
+and build your first attack) and the entire *climax* (8 → 9 → 10: forge the
+finite field, assemble AES, watch your whole arsenal go silent and the blob
+speak). Module 8 (`08-finite-field/`) is the reference template; Module 9 proves
+it scales to a big guided build (the `gf_mul` you write in 8 is imported into 9);
+Module 10 closes the Module 0↔10 loop. The remaining modules (2, 4, 5, 6, 7, 11)
+are designed (`../design/`) and are being built against this template. The
+proof-of-concept theaters and the validated AES summit also live in the
+top-level `../xor2aes/` package. See `../design/CRITIQUE.md` for an honest
 accounting of what is built versus designed.
