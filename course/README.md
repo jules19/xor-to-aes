@@ -67,17 +67,19 @@ Two rules the template enforces everywhere:
   7  Eve Destroys It       differential cryptanalysis kills MyCipher despite its avalanche
   8  The Finite Field      ** built ** — you forge multiplication; GF(2^8) discovered
   9  Building AES          ** built ** — assemble AES; grow the S-box; pass the NIST vectors
- 10  Eve's Silence         the whole arsenal vs your AES; all fail; the Module 0 blob speaks
+ 10  Eve's Silence         ** built ** — the whole arsenal vs your AES; all fail; the blob speaks
  11  The Frontier          what AES still can't do: ECB, integrity, key exchange
 ```
 
 ## Status
 
-**Modules 8 and 9 are built to full self-study form** — the gold standard and
-the summit. Module 8 (`08-finite-field/`) is the reference template; Module 9
-(`09-building-aes/`) proves it scales to the big guided build, and the `gf_mul`
-you write in 8 is imported straight into 9. The other modules are designed
-(`../design/`) and are being built against this template. The proof-of-concept
-theaters for Modules 0/3/8/10 and the validated AES summit live in the top-level
-`../xor2aes/` package. See `../design/CRITIQUE.md` for an honest accounting of
-what is built versus designed.
+**Modules 8, 9, and 10 are built to full self-study form** — the crown wall,
+the summit, and the boss fight: a continuous playable stretch through the climax
+of the course. Module 8 (`08-finite-field/`) is the reference template; Module 9
+(`09-building-aes/`) proves it scales to the big guided build (the `gf_mul` you
+write in 8 is imported straight into 9); Module 10 (`10-eves-silence/`) throws
+the whole earned arsenal at the AES from 9 and closes the Module 0↔10 loop. The
+other modules are designed (`../design/`) and are being built against this
+template. The proof-of-concept theaters and the validated AES summit also live
+in the top-level `../xor2aes/` package. See `../design/CRITIQUE.md` for an honest
+accounting of what is built versus designed.
