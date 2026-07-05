@@ -66,15 +66,18 @@ Two rules the template enforces everywhere:
   6  MyCipher              you assemble an SP-network and NAME it; Eve's toolbox bounces
   7  Eve Destroys It       differential cryptanalysis kills MyCipher despite its avalanche
   8  The Finite Field      ** built ** — you forge multiplication; GF(2^8) discovered
-  9  Building AES          SubBytes/ShiftRows/MixColumns/AddRoundKey; pass the NIST vectors
+  9  Building AES          ** built ** — assemble AES; grow the S-box; pass the NIST vectors
  10  Eve's Silence         the whole arsenal vs your AES; all fail; the Module 0 blob speaks
  11  The Frontier          what AES still can't do: ECB, integrity, key exchange
 ```
 
 ## Status
 
-**Module 8 is built to full self-study form** — the gold standard. The other
-modules are designed (`../design/`) and are being built against this template.
-The proof-of-concept theaters for Modules 0/3/8/10 and the validated AES summit
-live in the top-level `../xor2aes/` package. See `../design/CRITIQUE.md` for an
-honest accounting of what is built versus designed.
+**Modules 8 and 9 are built to full self-study form** — the gold standard and
+the summit. Module 8 (`08-finite-field/`) is the reference template; Module 9
+(`09-building-aes/`) proves it scales to the big guided build, and the `gf_mul`
+you write in 8 is imported straight into 9. The other modules are designed
+(`../design/`) and are being built against this template. The proof-of-concept
+theaters for Modules 0/3/8/10 and the validated AES summit live in the top-level
+`../xor2aes/` package. See `../design/CRITIQUE.md` for an honest accounting of
+what is built versus designed.

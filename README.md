@@ -77,19 +77,20 @@ DESIGN.md, xor2aes-requirements.md     <- the two seed documents this is built o
 
 ## Two things live here
 
-- **[`course/`](course/README.md)** — the actual self-study course. **Module 8
-  is built to full learner-facing form**: clone it, run `theater.py`, fill the
-  TODOs in `the_mixer.py`, and `pytest` grades your own code by having Eve
-  attack it. This is the gold-standard template the other eleven modules are
-  built against. Start at [`course/README.md`](course/README.md).
+- **[`course/`](course/README.md)** — the actual self-study course. **Modules 8
+  and 9 are built to full learner-facing form**: clone one, run `theater.py`,
+  fill the TODOs, and `pytest` grades your own code — Eve attacks your cipher in
+  Module 8; the NIST vectors grade your AES in Module 9. Module 8 is the
+  gold-standard template the rest are built against. Start at
+  [`course/README.md`](course/README.md).
 - **[`xor2aes/`](xor2aes/)** — the proof-of-concept slice: the validated AES
   summit, the Eve engine, and author-facing theaters for Modules 0/3/8/10 that
   prove the arc runs end to end.
 
 ## Status, honestly
 
-Built to full self-study form: **Module 8**. Validated as a proof-of-concept:
-the AES summit, the Eve engine, Modules 0/3/8/10, the Module 0↔10 loop. Designed
-but not yet built to learner form: Modules 1, 2, 4, 5, 6, 7 (incl. key-recovery),
-9, 11. The [`CRITIQUE.md`](design/CRITIQUE.md) is blunt about every gap — read it
+Built to full self-study form: **Modules 8 and 9**. Validated as a
+proof-of-concept: the AES summit, the Eve engine, Modules 0/3/8/10, the Module
+0↔10 loop. Designed but not yet built to learner form: Modules 1, 2, 4, 5, 6, 7
+(incl. key-recovery), 10, 11. The [`CRITIQUE.md`](design/CRITIQUE.md) is blunt about every gap — read it
 before you believe the [`DESIGN.md`](design/DESIGN.md).
