@@ -77,24 +77,23 @@ DESIGN.md, xor2aes-requirements.md     <- the two seed documents this is built o
 
 ## Two things live here
 
-- **[`course/`](course/README.md)** — the actual self-study course. **Seven
-  modules are built to full learner-facing form: 0, 1, 2, 3, 8, 9, 10** — the
+- **[`course/`](course/README.md)** — the actual self-study course. **Eight
+  modules are built to full learner-facing form: 0, 1, 2, 3, 4, 8, 9, 10** — the
   whole opening act *and* the whole climax. Clone one, run `theater.py`, fill the
   TODOs, and `pytest` grades your own code: you lose to Eve and build your first
-  two attacks (0 → 3), prove perfect secrecy and crib-drag a reused pad, then
-  forge the finite field (8), assemble AES against the NIST vectors (9), and
-  watch your whole arsenal go silent as the Module 0 blob speaks (10). Module 8
-  is the gold-standard template the rest are built against. Start at
-  [`course/README.md`](course/README.md).
+  attacks (0 → 3), hit the linear wall (4), then forge the finite field (8),
+  assemble AES against the NIST vectors (9), and watch your whole arsenal go
+  silent as the Module 0 blob speaks (10). Module 8 is the gold-standard template
+  the rest are built against. Start at [`course/README.md`](course/README.md).
 - **[`xor2aes/`](xor2aes/)** — the proof-of-concept slice: the validated AES
   summit, the Eve engine, and author-facing theaters for Modules 0/3/8/10 that
   prove the arc runs end to end.
 
 ## Status, honestly
 
-Built to full self-study form: **Modules 0, 1, 2, 3, 8, 9, and 10** — the whole
-opening act and the whole climax (40 passing gates). Validated as a
+Built to full self-study form: **Modules 0, 1, 2, 3, 4, 8, 9, and 10** — the whole
+opening act and the whole climax (46 passing gates). Validated as a
 proof-of-concept: the AES summit, the Eve engine, the author-facing theaters, the
-Module 0↔10 loop. Designed but not yet built to learner form: Modules 4, 5, 6, 7
-(incl. differential key-recovery), 11 — the mid-game. The [`CRITIQUE.md`](design/CRITIQUE.md) is blunt about every gap — read it
+Module 0↔10 loop. Designed but not yet built to learner form: Modules 5, 6, 7
+(incl. differential key-recovery), 11 — the rest of the mid-game. The [`CRITIQUE.md`](design/CRITIQUE.md) is blunt about every gap — read it
 before you believe the [`DESIGN.md`](design/DESIGN.md).
